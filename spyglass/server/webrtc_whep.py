@@ -16,6 +16,7 @@ from spyglass.url_parsing import check_urls_match
 if TYPE_CHECKING:
     from aiortc import (
         MediaStreamTrack,
+        RTCIceGatherer,
         RTCIceServer,
         RTCPeerConnection,
         RTCRtpCodecCapability,

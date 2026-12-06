@@ -1,3 +1,13 @@
+## v0.19.1 (2026-12-06)
+
+### Fix
+
+- import RTCIceGatherer only if webrtc is enabled (#192)
+
+### Dependency Update
+
+- Update aiortc requirement from ~=1.14.0 to ~=1.15.0 (#165)
+
 ## v0.19.0 (2026-07-12)
 
 ### Feat

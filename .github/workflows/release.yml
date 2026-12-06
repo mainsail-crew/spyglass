@@ -18,6 +18,7 @@ jobs:
         with:
           ref: 'develop'
           fetch-depth: 0
+          token: ${{ secrets.PAT }}
 
       - name: Create bump and changelog
         uses: commitizen-tools/commitizen-action@0.27.1

@@ -7,7 +7,6 @@ from fractions import Fraction
 from http import HTTPStatus
 from typing import TYPE_CHECKING
 
-from aiortc import RTCIceGatherer, RTCIceServer
 from picamera2.outputs import Output
 
 from spyglass import WEBRTC_ENABLED
@@ -17,6 +16,8 @@ from spyglass.url_parsing import check_urls_match
 if TYPE_CHECKING:
     from aiortc import (
         MediaStreamTrack,
+        RTCIceGatherer,
+        RTCIceServer,
         RTCPeerConnection,
         RTCRtpCodecCapability,
         RTCRtpTransceiver,
@@ -45,7 +46,7 @@ max_connections: int = 20
 media_relay: MediaRelay
 
 if WEBRTC_ENABLED:
-    from aiortc import RTCPeerConnection, RTCSessionDescription, sdp
+    from aiortc import RTCIceGatherer, RTCPeerConnection, RTCSessionDescription, sdp
     from aiortc.contrib.media import MediaRelay
     from aiortc.rtcrtpsender import RTCRtpSender
 
